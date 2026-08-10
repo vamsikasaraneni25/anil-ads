@@ -1,0 +1,13 @@
+/* About page */
+
+[data-page="about"] .process-step {
+  height: 100%;
+}
+
+[data-page="about"] .split-grid h2 {
+  font-size: clamp(2rem, 4vw, 3.2rem);
+}
+
+[data-page="about"] .split-grid p:last-of-type {
+  margin-bottom: 28px;
+}

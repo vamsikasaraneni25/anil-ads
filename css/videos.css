@@ -1,0 +1,31 @@
+/* Videos */
+
+.video-card .card__media::after {
+  position: absolute;
+  inset: 0;
+  content: "";
+  background: rgba(4, 21, 43, 0.24);
+}
+
+.play-button {
+  position: absolute;
+  z-index: 2;
+  top: 50%;
+  left: 50%;
+  width: 54px;
+  height: 54px;
+  display: grid;
+  place-items: center;
+  border: 0;
+  border-radius: 50%;
+  color: var(--white);
+  background: var(--blue-700);
+  transform: translate(-50%, -50%);
+  transition: transform var(--transition), background var(--transition);
+}
+
+.video-card:hover .play-button {
+  background: var(--blue-600);
+  transform: translate(-50%, -50%) scale(1.08);
+}
+
